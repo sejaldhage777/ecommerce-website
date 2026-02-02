@@ -1,0 +1,87 @@
+/* ==============================
+   BREADCRUMB
+================================ */
+.breadcrum {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 80px;
+  font-size: 14px;
+  color: #555;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fafafa;
+  box-sizing: border-box;
+}
+
+/* ARROW ICON */
+.breadcrum img {
+  width: 10px;
+  height: 10px;
+  opacity: 0.6;
+}
+
+/* ACTIVE / LAST ITEM */
+.breadcrum span,
+.breadcrum > :last-child {
+  color: #000;
+  font-weight: 500;
+}
+
+/* LINKS */
+.breadcrum a {
+  text-decoration: none;
+  color: #555;
+  transition: color 0.2s ease;
+}
+
+.breadcrum a:hover {
+  color: #ff4141;
+}
+
+/* ==============================
+   RESPONSIVE MEDIA QUERIES
+================================ */
+
+/* Tablets & small laptops */
+@media (max-width: 1024px) {
+  .breadcrum {
+    padding: 18px 40px;
+    font-size: 13.5px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  .breadcrum {
+    padding: 15px 25px;
+    font-size: 13px;
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+
+  .breadcrum img {
+    width: 9px;
+    height: 9px;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 480px) {
+  .breadcrum {
+    padding: 12px 16px;
+    font-size: 12.5px;
+    gap: 6px;
+  }
+
+  .breadcrum img {
+    width: 8px;
+    height: 8px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 360px) {
+  .breadcrum {
+    font-size: 12px;
+  }
+}

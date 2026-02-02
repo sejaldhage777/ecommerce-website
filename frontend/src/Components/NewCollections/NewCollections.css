@@ -1,0 +1,85 @@
+/* ==============================
+   NEW COLLECTIONS SECTION
+================================ */
+.new-collections {
+  width: 100%;
+  padding: 80px 100px;
+  box-sizing: border-box;
+  background-color: #f8f8f8;
+}
+
+/* HEADING */
+.new-collections h1 {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  color: #171717;
+}
+
+.new-collections hr {
+  width: 220px;
+  height: 4px;
+  background-color: #ff4141;
+  border: none;
+  border-radius: 10px;
+  margin: 15px auto 50px;
+}
+
+/* ==============================
+   COLLECTION GRID
+================================ */
+.collections {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  justify-items: center;
+}
+
+/* ==============================
+   RESPONSIVE BREAKPOINTS
+================================ */
+
+/* Large tablets / laptops */
+@media (max-width: 1200px) {
+  .new-collections {
+    padding: 70px 60px;
+  }
+
+  .collections {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 900px) {
+  .new-collections h1 {
+    font-size: 32px;
+  }
+
+  .collections {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 600px) {
+  .new-collections {
+    padding: 50px 20px;
+  }
+
+  .new-collections h1 {
+    font-size: 28px;
+  }
+
+  .new-collections hr {
+    width: 160px;
+    margin-bottom: 40px;
+  }
+
+  .collections {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}

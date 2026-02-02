@@ -1,0 +1,268 @@
+.cartitems {
+  width: 90%;
+  max-width: 1200px;
+  margin: 60px auto;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  color: #333;
+}
+
+/* ---------- HEADER ---------- */
+.cartitems-format-main {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr 1fr 1fr 0.5fr;
+  align-items: center;
+  font-weight: 600;
+  color: #555;
+  padding: 12px 0;
+}
+
+.cartitems hr {
+  border: none;
+  height: 1px;
+  background: #e5e5e5;
+  margin: 10px 0;
+}
+
+/* ---------- CART ITEM ---------- */
+.cartitems-format {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr 1fr 1fr 0.5fr;
+  align-items: center;
+  padding: 18px 0;
+}
+
+.cartico-product-icon {
+  width: 70px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.cartitems-format p {
+  font-size: 15px;
+}
+
+/* ---------- QUANTITY ---------- */
+.cartitems-quantity {
+  width: 45px;
+  height: 35px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background: #f8f8f8;
+  font-weight: 600;
+  cursor: default;
+}
+
+/* ---------- REMOVE ICON ---------- */
+.cartitems-format img[alt="remove"] {
+  width: 22px;
+  transition: transform 0.2s ease;
+}
+
+.cartitems-format img[alt="remove"]:hover {
+  transform: scale(1.2);
+}
+
+/* ---------- TOTAL SECTION ---------- */
+.cartitems-down {
+  margin-top: 50px;
+  padding: 30px;
+  background: #fafafa;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.cartitems-total h1 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.cartitems-total-item,
+.cartitems-total-items {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  padding: 10px 0;
+}
+
+.cartitems-total-items h3 {
+  font-size: 18px;
+}
+
+/* ---------- CHECKOUT BUTTON ---------- */
+.cartitems-checkout {
+  margin-top: 25px;
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #ff7a18, #ffb347);
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cartitems-checkout:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255,122,24,0.4);
+}
+
+/* ---------- PROMO CODE ---------- */
+.cartitems-promocode {
+  margin-top: 40px;
+  padding: 25px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+.cartitems-promocode p {
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.cartitems-promobox {
+  display: flex;
+  gap: 10px;
+}
+
+.cartitems-promobox input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+.cartitems-promobox button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #333;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.cartitems-promobox button:hover {
+  background: #000;
+}
+
+/* ---------- EMPTY CART ---------- */
+.cartitems > p {
+  background: #fafafa;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+/* ==============================
+   RESPONSIVE – CART ITEMS
+================================ */
+
+/* Large tablets / small laptops */
+@media (max-width: 1024px) {
+  .cartitems-format-main,
+  .cartitems-format {
+    grid-template-columns: 1fr 2fr 1fr 1fr;
+  }
+
+  .cartitems-format-main p:nth-child(n+5),
+  .cartitems-format p:nth-child(n+5) {
+    display: none;
+  }
+
+  .cartitems-down {
+    padding: 25px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  .cartitems-format-main,
+  .cartitems-format {
+    grid-template-columns: 1fr 2fr 1fr;
+    row-gap: 12px;
+  }
+
+  .cartitems-format-main p:nth-child(n+4),
+  .cartitems-format p:nth-child(n+4) {
+    display: none;
+  }
+
+  .cartico-product-icon {
+    width: 60px;
+  }
+
+  .cartitems-total-item,
+  .cartitems-total-items {
+    font-size: 15px;
+  }
+
+  .cartitems-total h1 {
+    font-size: 20px;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 600px) {
+  .cartitems {
+    padding: 0 10px;
+  }
+
+  .cartitems-format-main {
+    display: none; /* hide header completely */
+  }
+
+  .cartitems-format {
+    grid-template-columns: 80px 1fr;
+    align-items: center;
+    padding: 15px 0;
+  }
+
+  .cartitems-format p {
+    font-size: 14px;
+  }
+
+  .cartitems-quantity {
+    width: 40px;
+    height: 32px;
+  }
+
+  .cartitems-format img[alt="remove"] {
+    width: 20px;
+  }
+
+  .cartitems-down {
+    padding: 20px;
+  }
+
+  .cartitems-promobox {
+    flex-direction: column;
+  }
+
+  .cartitems-promobox button {
+    width: 100%;
+  }
+}
+
+/* Small phones */
+@media (max-width: 400px) {
+  .cartico-product-icon {
+    width: 55px;
+  }
+
+  .cartitems-format p {
+    font-size: 13px;
+  }
+
+  .cartitems-checkout {
+    font-size: 15px;
+    padding: 12px;
+  }
+
+  .cartitems-total-items h3 {
+    font-size: 16px;
+  }
+}

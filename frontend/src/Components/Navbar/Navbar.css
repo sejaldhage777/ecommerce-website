@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* =====================
+   NAVBAR
+===================== */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 40px;
+  background: #ffffff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* =====================
+   LOGO
+===================== */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-logo img {
+  width: 45px;
+}
+
+.nav-logo p {
+  font-size: 30px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* =====================
+   MENU
+===================== */
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 45px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.nav-menu li {
+  cursor: pointer;
+  position: relative;
+}
+
+.nav-menu li a {
+  color: #555;
+  text-decoration: none;
+}
+
+.nav-menu li:hover a {
+  color: #ff4141;
+}
+
+/* Active underline */
+.nav-menu hr {
+  border: none;
+  width: 60%;
+  height: 3px;
+  background: #ff4141;
+  border-radius: 10px;
+  margin-top: 4px;
+}
+
+/* =====================
+   LOGIN & CART
+===================== */
+.nav-login-cart {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-login-cart button {
+  padding: 10px 26px;
+  border-radius: 30px;
+  border: 1px solid #ff4141;
+  background: transparent;
+  color: #ff4141;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-login-cart button:hover {
+  background: #ff4141;
+  color: #fff;
+}
+
+.nav-login-cart img {
+  width: 30px;
+  cursor: pointer;
+}
+
+/* Cart count badge */
+.nav-cart-count {
+  width: 20px;
+  height: 20px;
+  background: #ff4141;
+  color: #fff;
+  font-size: 12px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  top: -12px;
+  right: 20px;
+}
+
+/* =====================
+   DROPDOWN ICON
+===================== */
+.navbar > img {
+  display: none;
+  width: 24px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.navbar > img.open {
+  transform: rotate(180deg);
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+
+/* Tablet & Mobile */
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 12px 20px;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 0;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    display: none;
+  }
+
+  .nav-menu-visible {
+    display: flex;
+  }
+
+  .nav-menu li {
+    font-size: 18px;
+  }
+
+  .navbar > img {
+    display: block;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .nav-logo p {
+    font-size: 22px;
+  }
+
+  .nav-login-cart button {
+    display: none;
+  }
+
+  .nav-cart-count {
+    top: -10px;
+    right: 16px;
+  }
+}

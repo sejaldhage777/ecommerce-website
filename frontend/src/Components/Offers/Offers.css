@@ -1,0 +1,142 @@
+/* ==============================
+   OFFERS SECTION
+================================ */
+.Offers {
+  width: 100%;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 100px;
+  box-sizing: border-box;
+  background: linear-gradient(180deg, #fde1ff 0%, #e1ffea22 100%);
+}
+
+/* ==============================
+   LEFT CONTENT
+================================ */
+.offers-left {
+  flex: 1;
+}
+
+.offers-left h1 {
+  font-size: 64px;
+  font-weight: 700;
+  color: #171717;
+  line-height: 1.1;
+}
+
+.offers-left p {
+  margin: 20px 0;
+  font-size: 18px;
+  font-weight: 500;
+  color: #555555;
+  max-width: 520px;
+}
+
+.offers-left button {
+  margin-top: 30px;
+  padding: 15px 38px;
+  border-radius: 35px;
+  border: none;
+  background-color: #ff4141;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.offers-left button:hover {
+  background-color: #e63939;
+  transform: translateY(-2px);
+}
+
+/* ==============================
+   RIGHT IMAGE
+================================ */
+.offers-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.offers-right img {
+  width: 100%;
+  max-width: 420px;
+  object-fit: contain;
+}
+
+/* ==============================
+   RESPONSIVE BREAKPOINTS
+================================ */
+
+/* Large tablets / small laptops */
+@media (max-width: 1200px) {
+  .Offers {
+    padding: 70px 60px;
+  }
+
+  .offers-left h1 {
+    font-size: 54px;
+  }
+
+  .offers-left p {
+    font-size: 17px;
+  }
+
+  .offers-right img {
+    max-width: 380px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 900px) {
+  .Offers {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 40px;
+  }
+
+  .offers-left h1 {
+    font-size: 46px;
+  }
+
+  .offers-left p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .offers-right {
+    margin-top: 50px;
+  }
+
+  .offers-right img {
+    max-width: 320px;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 600px) {
+  .Offers {
+    padding: 50px 20px;
+    min-height: auto;
+  }
+
+  .offers-left h1 {
+    font-size: 34px;
+  }
+
+  .offers-left p {
+    font-size: 16px;
+  }
+
+  .offers-left button {
+    padding: 12px 30px;
+    font-size: 16px;
+  }
+
+  .offers-right img {
+    max-width: 260px;
+  }
+}

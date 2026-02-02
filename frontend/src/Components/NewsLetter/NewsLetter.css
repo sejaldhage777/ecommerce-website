@@ -1,0 +1,128 @@
+/* ==============================
+   NEWSLETTER SECTION
+================================ */
+.newsletter {
+  width: 100%;
+  max-width: 1100px;
+  margin: 80px auto;
+  padding: 70px 40px;
+  background: linear-gradient(135deg, #f8f9ff, #eef1ff);
+  text-align: center;
+  border-radius: 18px;
+  box-sizing: border-box;
+}
+
+/* HEADING */
+.newsletter h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 12px;
+}
+
+/* SUBTEXT */
+.newsletter p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 35px;
+  line-height: 1.6;
+}
+
+/* INPUT + BUTTON WRAPPER */
+.newsletter div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* EMAIL INPUT */
+.newsletter input {
+  width: 320px;
+  max-width: 100%;
+  padding: 14px 18px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.newsletter input:focus {
+  border-color: #ff4141;
+  box-shadow: 0 0 0 3px rgba(255, 65, 65, 0.15);
+}
+
+/* SUBSCRIBE BUTTON */
+.newsletter button {
+  padding: 14px 30px;
+  border-radius: 10px;
+  border: none;
+  background-color: #ff4141;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.newsletter button:hover {
+  background-color: #e63939;
+  transform: translateY(-1px);
+}
+
+/* ==============================
+   RESPONSIVE MEDIA QUERIES
+================================ */
+
+/* Tablets */
+@media (max-width: 900px) {
+  .newsletter {
+    padding: 60px 30px;
+    margin: 60px 20px;
+  }
+
+  .newsletter h1 {
+    font-size: 30px;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 600px) {
+  .newsletter {
+    padding: 50px 20px;
+    border-radius: 14px;
+  }
+
+  .newsletter h1 {
+    font-size: 26px;
+  }
+
+  .newsletter p {
+    font-size: 15px;
+    margin-bottom: 25px;
+  }
+
+  .newsletter div {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .newsletter input,
+  .newsletter button {
+    width: 100%;
+    max-width: 340px;
+  }
+}
+
+/* Small mobiles */
+@media (max-width: 400px) {
+  .newsletter h1 {
+    font-size: 24px;
+  }
+
+  .newsletter p {
+    font-size: 14px;
+  }
+}
